@@ -1,0 +1,125 @@
+:root {
+  --ss-text: #242628;
+  --ss-title: #1d1f21;
+  --ss-secondary: #62666d;
+  --ss-rule: #e4e6e9;
+  --ss-link: #254577;
+  --bs-link-color: var(--ss-link);
+  --bs-link-hover-color: #17305a;
+  --bs-body-font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+}
+body {
+  background: #fff;
+  color: var(--ss-text);
+  line-height: 1.78;
+}
+main.content {
+  width: 100%;
+  max-width: 42rem;
+  min-width: 0;
+  justify-self: center;
+  font-size: 1.02rem;
+}
+main.content p, main.content li { line-height: 1.82; }
+main.content p { margin-bottom: 1.05em; }
+main.content h1, main.content h2 {
+  color: var(--ss-title);
+  font-weight: 650;
+  letter-spacing: normal;
+}
+main.content h1 { font-size: clamp(1.85rem, 3vw, 2.12rem); line-height: 1.24; }
+main.content h2 {
+  font-size: 1.5rem;
+  line-height: 1.34;
+  margin: 2.2rem 0 .85rem;
+  padding: 0 0 .42rem;
+  border-bottom: 1px solid var(--ss-rule);
+}
+main.content .subtitle {
+  color: var(--ss-secondary);
+  font: 400 1.02rem/1.5 system-ui, sans-serif;
+  margin-top: .45rem;
+}
+main.content a:not(.anchorjs-link) {
+  color: var(--ss-link);
+  text-underline-offset: .19em;
+  text-decoration-color: #a9b4c6;
+  text-decoration-thickness: .06em;
+}
+main.content a:hover { text-decoration-color: currentColor; }
+#quarto-sidebar .sidebar-title a { font-size: 1.18rem; color: var(--ss-title); }
+#quarto-sidebar .sidebar-item { padding-block: .06rem; }
+#quarto-sidebar .sidebar-item-text { line-height: 1.48; }
+#quarto-sidebar .sidebar-item .active { color: var(--ss-link); font-weight: 650; }
+#quarto-margin-sidebar { font-size: .9rem; }
+#TOC a.active { color: var(--ss-link) !important; border-left-color: #8799b7; }
+main.content blockquote {
+  color: var(--ss-secondary);
+  border-left: 2px solid #d0d4da;
+  background: transparent;
+  padding: .2rem .95rem;
+}
+main.content blockquote p { margin: 0; }
+main.content table { font-size: .95rem; }
+main.content thead th { background: #f6f7f8; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--ss-link); outline-offset: 2px; }
+@media (max-width: 600px) {
+  main.content { font-size: 1rem; }
+  main.content h2 { font-size: 1.35rem; }
+}
+
+/* English leads; consecutive Chinese notes remain legible on mobile. */
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif;
+}
+main.content {
+  font-size: 1.02rem;
+}
+main.content h1 { font-size: clamp(1.85rem, 3.3vw, 2.38rem); }
+main.content h2 { font-size: 1.52rem; }
+main.content .subtitle,
+main.content .zh-note,
+main.content .zh-heading,
+#quarto-sidebar .nav-zh {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  color: #555b64;
+}
+main.content .subtitle { font-size: .94rem; line-height: 1.6; }
+main.content .zh-note { font-size: .89rem; line-height: 1.7; }
+main.content .zh-note p, main.content .zh-note li { line-height: 1.7; }
+main.content .zh-heading { font-size: .91rem; margin: -.5rem 0 .95rem; }
+main.content .zh-heading p { margin: 0; }
+#quarto-sidebar .nav-zh {
+  display: block;
+  font-size: .75rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+#quarto-sidebar .sidebar-title .nav-zh { margin-top: .3rem; font-size: .83rem; }
+#quarto-sidebar .sidebar-item { padding-block: .14rem; }
+
+.work-card{border:1px solid var(--ss-rule);border-radius:.4rem;padding:1rem 1.2rem;margin:1rem 0;background:#fff}
+.work-card h3{margin:.1rem 0 .45rem}
+.work-card img{display:block;max-width:100%;max-height:16rem;object-fit:contain}
+
+
+/* Reading proportions checked against the reference's Quarto chapter pages. */
+main.content { max-width: 42rem; font-size: 1.02rem; }
+main.content p, main.content li { line-height: 1.84; }
+main.content h1 { font-size: clamp(1.78rem, 3vw, 2rem); line-height: 1.22; }
+main.content h2 {
+  font-size: clamp(1.42rem, 2.2vw, 1.65rem);
+  line-height: 1.28;
+  font-weight: 650;
+  margin-top: 2.25rem;
+}
+main.content h3 { font-size: 1.17rem; font-weight: 650; margin-top: 1.6rem; }
+main.content .zh-note { font-size: .91rem; margin-bottom: 1.15rem; }
+main.content .zh-note p, main.content .zh-note li { line-height: 1.75; }
+#quarto-sidebar .sidebar-item-text { font-size: .925rem; line-height: 1.48; }
+#quarto-sidebar .nav-zh { font-size: .78rem; line-height: 1.52; }
+#quarto-margin-sidebar .nav-link { font-size: .875rem; }
+main.content table { font-size: .93rem; }
+main.content table td, main.content table th { vertical-align: top; }
+main.content a { overflow-wrap: anywhere; }
+@media (max-width: 600px) { main.content { font-size: 1rem; } }
