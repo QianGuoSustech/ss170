@@ -162,6 +162,10 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="./assignments.html"> 
 <span class="menu-text">Assignments</span></a>
   </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./references.html"> 
+<span class="menu-text">References</span></a>
+  </li>  
   <li class="nav-item dropdown ">
     <a class="nav-link dropdown-toggle" href="#" id="nav-menu-showcase" role="link" data-bs-toggle="dropdown" aria-expanded="false">
  <span class="menu-text">Showcase</span>
@@ -229,7 +233,6 @@ ul.task-list li input[type="checkbox"] {
 <div class="zh-note" lang="zh-Hans">
 <p>一项遗产实践被拍摄、打上标签并传播后，会发生什么？我们先分析谁在赋予遗产意义，再用双人短视频检验自己的理解。</p>
 </div>
-
 <section id="start-here" class="level2">
 <h2 class="anchored" data-anchor-id="start-here">Start here</h2>
 <table class="caption-top table">
@@ -257,6 +260,10 @@ ul.task-list li input[type="checkbox"] {
 <td style="text-align: left;">Worked cases and exercises on evidence, circulation and storyboard design.</td>
 </tr>
 <tr class="odd">
+<td style="text-align: left;"><a href="./references.html">References</a><br><span class="ss-small" lang="zh-Hans">参考文献</span></td>
+<td style="text-align: left;">Slide citations and further reading for every topic.</td>
+</tr>
+<tr class="even">
 <td style="text-align: left;"><a href="./assignments.html">Assignments</a><br><span class="ss-small" lang="zh-Hans">作业与期末</span></td>
 <td style="text-align: left;">The midterm, the two-person video, and the final presentation rubric.</td>
 </tr>
@@ -273,7 +280,9 @@ ul.task-list li input[type="checkbox"] {
 <section id="screenings-and-showcase" class="level2">
 <h2 class="anchored" data-anchor-id="screenings-and-showcase">Screenings and showcase</h2>
 <p>See the <a href="./reviewers.html">final presentation reviewers</a> and the <a href="./gallery.html">student-work showcase</a>. The gallery is curated by the instructor; it is not a submission form and does not display individual grades.</p>
-<div class="zh-note" lang="zh-Hans"><p>期末评审和学生作品展各有入口。作品展由老师维护，不收作业，也不显示学生成绩。</p></div>
+<div class="zh-note" lang="zh-Hans">
+<p>期末评审和学生作品展各有入口。作品展由老师维护，不收作业，也不显示学生成绩。</p>
+</div>
 
 
 </section>
@@ -352,7 +361,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/littlecat0423\.github\.io\/ss170\/");
+        var filterRegex = new RegExp("https:\/\/qianguosustech\.github\.io\/ss170\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

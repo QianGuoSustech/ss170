@@ -163,6 +163,10 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="./assignments.html"> 
 <span class="menu-text">Assignments</span></a>
   </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./references.html"> 
+<span class="menu-text">References</span></a>
+  </li>  
   <li class="nav-item dropdown ">
     <a class="nav-link dropdown-toggle" href="#" id="nav-menu-showcase" role="link" data-bs-toggle="dropdown" aria-expanded="false">
  <span class="menu-text">Showcase</span>
@@ -434,6 +438,12 @@ ul.task-list li input[type="checkbox"] {
  <span class="menu-text">Lecture slides and resources</span></a>
   </div>
 </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References and readings</span></a>
+  </div>
+</li>
     </ul>
     </div>
 </nav>
@@ -449,6 +459,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#in-the-slides" id="toc-in-the-slides" class="nav-link" data-scroll-target="#in-the-slides">In the slides</a></li>
   <li><a href="#try-it" id="toc-try-it" class="nav-link" data-scroll-target="#try-it">Try it</a></li>
   <li><a href="#connect-it" id="toc-connect-it" class="nav-link" data-scroll-target="#connect-it">Connect it</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
   </ul>
 </nav>
     </div>
@@ -508,8 +519,23 @@ ul.task-list li input[type="checkbox"] {
 <section id="connect-it" class="level2">
 <h2 class="anchored" data-anchor-id="connect-it">Connect it</h2>
 <p><a href="./festival-publics.html">Festivals, ritual time and hashtag publics</a> · <a href="./heritage-hotspots.html">Heritage hotspots, check-ins and the tourist gaze</a> · <a href="./practice.html">Applied studio</a></p>
+</section>
+<section id="references" class="level2">
+<h2 class="anchored" data-anchor-id="references">References</h2>
+<div class="zh-note" lang="zh-Hans">
+<p>参考文献与延伸阅读</p>
+</div>
+<p><a href="./references.html">Browse all course references</a>.</p>
+<p><a href="assets/slides/heritage-places-and-stories.pdf#page=38">Open the cited slide or original reading list</a>.</p>
+<section id="cited-in-the-slides" class="level3">
+<h3 class="anchored" data-anchor-id="cited-in-the-slides">Cited in the slides</h3>
+<ul>
+<li>Jenkins, H. (2007, March 21). <a href="https://henryjenkins.org/blog/2007/03/transmedia_storytelling_101.html"><em>Transmedia Storytelling 101.</em></a> Author’s original essay. The definition in the storytelling deck, original p.&nbsp;52 / excerpt p.&nbsp;29, matches this essay.</li>
+<li>Bonaccorsi, J. (2008). <a href="https://doi.org/10.4000/edc.718"><em>Devenir habitant : médiations de la ville dans les blogs d’expatriés au Japon.</em></a> Études de communication, 31, 15–36. Storytelling deck bibliography, original p.&nbsp;61 / excerpt p.&nbsp;38. A case on how participants narrate a city online.</li>
+</ul>
 
 
+</section>
 </section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
@@ -586,7 +612,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/littlecat0423\.github\.io\/ss170\/");
+        var filterRegex = new RegExp("https:\/\/qianguosustech\.github\.io\/ss170\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

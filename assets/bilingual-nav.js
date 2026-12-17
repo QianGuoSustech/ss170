@@ -5,6 +5,8 @@
     'Slides': '课件',
     'Workbooks': '练习册',
     'Assignments': '作业',
+    'References': '参考文献',
+    'References and readings': '参考文献与阅读',
     'Showcase': '作品展',
     'Lecture slides and resources': '课件与资源',
     'Practice workbooks': '实践练习',

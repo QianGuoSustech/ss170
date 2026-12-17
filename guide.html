@@ -163,6 +163,10 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="./assignments.html"> 
 <span class="menu-text">Assignments</span></a>
   </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./references.html"> 
+<span class="menu-text">References</span></a>
+  </li>  
   <li class="nav-item dropdown ">
     <a class="nav-link dropdown-toggle" href="#" id="nav-menu-showcase" role="link" data-bs-toggle="dropdown" aria-expanded="false">
  <span class="menu-text">Showcase</span>
@@ -434,6 +438,12 @@ ul.task-list li input[type="checkbox"] {
  <span class="menu-text">Lecture slides and resources</span></a>
   </div>
 </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References and readings</span></a>
+  </div>
+</li>
     </ul>
     </div>
 </nav>
@@ -477,6 +487,10 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<p>Each topic ends with its own references. Use the <a href="./references.html">references index</a> to browse by topic.</p>
+<div class="zh-note" lang="zh-Hans">
+<p>每个专题末尾都有文献；也可以直接打开总索引。</p>
+</div>
 <section id="five-reading-groups-thirteen-topics" class="level2">
 <h2 class="anchored" data-anchor-id="five-reading-groups-thirteen-topics">Five reading groups, thirteen topics</h2>
 <p>Start anywhere or read in order. These are reading topics, not weeks. The seven approved slide packages in the <a href="./resources.html">Resource library</a> are a separate index: individual packages support several topics.</p>
@@ -621,7 +635,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/littlecat0423\.github\.io\/ss170\/");
+        var filterRegex = new RegExp("https:\/\/qianguosustech\.github\.io\/ss170\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
