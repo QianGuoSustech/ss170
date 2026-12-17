@@ -1,6 +1,6 @@
 # SS170 · Social Media and Cultural Heritage
 
-[Open the public student website](https://littlecat0423.github.io/ss170/).
+[Open the public student website](https://qianguosustech.github.io/ss170/).
 
 This repository publishes the bilingual course reader and approved student downloads. It does not contain teacher notes, student submissions, grades, or private project history.
 
