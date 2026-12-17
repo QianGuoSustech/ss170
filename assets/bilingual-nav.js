@@ -1,5 +1,17 @@
 (() => {
   const labels = {
+    'Home': '首页',
+    'Course guide': '课程说明',
+    'Slides': '课件',
+    'Workbooks': '练习册',
+    'Assignments': '作业',
+    'Showcase': '作品展',
+    'Lecture slides and resources': '课件与资源',
+    'Practice workbooks': '实践练习',
+    'Observation and evidence': '观察、证据与解释',
+    'Platforms, circulation and labels': '平台传播与标签',
+    'From research to a three-shot storyboard': '从调研到三镜头分镜',
+
     "Platform and heritage foundations": "平台与遗产基础",
     "What is a social platform?": "什么是社交平台？",
     "How something becomes heritage": "什么成为遗产？",
@@ -25,7 +37,6 @@
     'Social Media and Cultural Heritage': '社交媒体与文化遗产',
     'Start here': '课程首页',
     'Study guides': '学习导读',
-    'Practice workbooks': '练习与工作表',
     'Study guide index': '导读索引',
     'Heritage, use and mediation': '遗产、使用与中介',
     'Museums, media and the uses of heritage': '博物馆、媒介与遗产之用',
@@ -44,7 +55,7 @@
     'Student work': '学生作品展',
     'Resource library': '资源索引'
   };
-  for (const node of document.querySelectorAll('#quarto-sidebar .menu-text, #quarto-sidebar .sidebar-title > a')) {
+  for (const node of document.querySelectorAll('#quarto-sidebar .menu-text, #quarto-sidebar .sidebar-title > a, #quarto-header .nav-link .menu-text')) {
     const zh = labels[node.textContent.trim()];
     if (!zh) continue;
     const sub = document.createElement('span');
